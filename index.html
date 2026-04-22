@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BLOOM hair｜大人のためのデザインヘアサロン</title>
+<meta name="description" content="表参道の隠れ家美容室。あなたの"似合う"を引き出す、縮毛矯正・透明感カラー特化サロン。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#0E0B0A;
+  --bg-2:#181513;
+  --panel:#1F1B19;
+  --line:rgba(232,217,196,0.1);
+  --line-soft:rgba(232,217,196,0.05);
+  --ink:#F4EBDF;
+  --ink-2:#C9BCA9;
+  --muted:#807466;
+  --rose:#D4A29A;
+  --rose-dk:#A87870;
+  --gold:#C9A86A;
+  --gold-lt:#E8CB8C;
+  --beige:#E8D9C4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter','Noto Serif JP',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.serif{font-family:'Cormorant Garamond', serif}
+.jpserif{font-family:'Noto Serif JP', serif}
+
+/* Background grain */
+body::after{
+  content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;
+  opacity:0.4;
+  background-image:
+    radial-gradient(circle at 25% 20%, rgba(212,162,154,0.08), transparent 50%),
+    radial-gradient(circle at 75% 80%, rgba(201,168,106,0.06), transparent 50%);
+}
+
+/* Top news ticker */
+.news{
+  background:var(--bg-2);border-bottom:1px solid var(--line-soft);
+  padding:11px 20px;text-align:center;font-size:11px;
+  letter-spacing:0.2em;color:var(--gold-lt);
+}
+.news .star{color:var(--rose);margin:0 6px}
+
+/* Nav */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(14,11,10,0.85);
+  backdrop-filter:blur(24px);
+  border-bottom:1px solid var(--line-soft);
+}
+.nav-inner{
+  max-width:1320px;margin:0 auto;padding:22px 32px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{
+  width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond', serif;font-weight:600;font-size:22px;
+  color:var(--gold-lt);letter-spacing:0;
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.brand-name{
+  font-family:'Cormorant Garamond', serif;
+  font-weight:600;font-size:22px;letter-spacing:0.15em;color:var(--ink);
+}
+.brand-sub{font-size:9.5px;color:var(--muted);letter-spacing:0.4em;margin-top:3px}
+.nav-menu{display:flex;align-items:center;gap:32px}
+.nav-menu a{
+  font-size:12px;color:var(--ink-2);
+  letter-spacing:0.2em;text-transform:uppercase;
+  transition:color .25s;
+  position:relative;
+}
+.nav-menu a:not(.nav-cta)::after{
+  content:'';position:absolute;left:0;bottom:-4px;width:0;height:1px;
+  background:var(--gold);transition:width .3s;
+}
+.nav-menu a:hover::after{width:100%}
+.nav-menu a:hover{color:var(--gold-lt)}
+.nav-cta{
+  border:1px solid var(--gold);
+  padding:11px 22px;
+  color:var(--gold-lt) !important;
+  letter-spacing:0.18em !important;
+  transition:background .3s, color .3s !important;
+}
+.nav-cta:hover{background:var(--gold);color:var(--bg) !important}
+.nav-cta::after{display:none !important}
+@media(max-width:900px){.nav-menu a:not(.nav-cta){display:none}}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  min-height:96vh;display:flex;align-items:center;
+  padding:60px 32px;
+}
+.hero-inner{
+  max-width:1320px;margin:0 auto;width:100%;
+  display:grid;grid-template-columns:1.05fr 0.95fr;gap:60px;align-items:center;
+}
+.hero-text{position:relative;z-index:5}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:14px;
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:14px;color:var(--gold-lt);letter-spacing:0.4em;
+  margin-bottom:36px;
+}
+.hero-tag::before, .hero-tag::after{
+  content:'';height:1px;width:40px;background:var(--gold);
+}
+.hero h1{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:clamp(40px, 6.4vw, 88px);
+  line-height:1.25;letter-spacing:0.02em;
+  color:var(--ink);margin-bottom:30px;
+}
+.hero h1 .ja{display:block;margin-top:14px;font-size:0.45em;color:var(--ink-2);letter-spacing:0.1em;font-weight:400}
+.hero h1 .accent{
+  background:linear-gradient(120deg, var(--gold-lt), var(--rose));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  font-family:'Cormorant Garamond', serif;font-style:italic;font-weight:500;
+}
+.hero p{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:15px;color:var(--ink-2);
+  margin-bottom:40px;max-width:480px;line-height:2.1;
+}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+.btn-main{
+  display:inline-flex;align-items:center;gap:14px;
+  background:var(--gold);color:var(--bg);
+  padding:18px 32px;
+  font-size:13px;font-weight:600;letter-spacing:0.25em;
+  text-transform:uppercase;
+  transition:background .3s, transform .3s, box-shadow .3s;
+  box-shadow:0 6px 20px rgba(201,168,106,0.25);
+}
+.btn-main:hover{background:var(--gold-lt);transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,168,106,0.4)}
+.btn-line{
+  display:inline-flex;align-items:center;gap:10px;
+  background:transparent;color:var(--ink);
+  border:1px solid var(--line);
+  padding:18px 26px;font-size:13px;font-weight:500;letter-spacing:0.2em;
+  text-transform:uppercase;
+  transition:border-color .3s, color .3s;
+}
+.btn-line:hover{border-color:var(--gold);color:var(--gold-lt)}
+.hero-meta{
+  display:flex;gap:32px;padding-top:30px;border-top:1px solid var(--line-soft);
+}
+.hero-meta-item .num{
+  font-family:'Cormorant Garamond', serif;
+  font-size:30px;color:var(--gold-lt);font-weight:500;line-height:1;
+}
+.hero-meta-item .label{
+  font-size:10px;color:var(--muted);letter-spacing:0.3em;text-transform:uppercase;margin-top:6px;
+}
+
+/* Hero visual */
+.hero-visual{
+  position:relative;aspect-ratio:4/5;
+  display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;
+  gap:14px;
+}
+.hv-tile{
+  position:relative;border-radius:2px;overflow:hidden;
+  transition:transform .6s;
+}
+.hv-tile:hover{transform:scale(1.03)}
+.hv-tile-1{
+  grid-column:1;grid-row:1/3;
+  background:
+    linear-gradient(135deg, #2A1F1A 0%, #4A332B 50%, #6B4A3E 100%);
+}
+.hv-tile-2{
+  background:
+    linear-gradient(135deg, var(--rose-dk), var(--rose));
+}
+.hv-tile-3{
+  background:
+    linear-gradient(135deg, #1A1614 0%, #2A2420 100%);
+  border:1px solid var(--line);
+}
+.hv-tile::after{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 30% 30%, rgba(232,203,140,0.2), transparent 50%);
+}
+.hv-tile-text{
+  position:absolute;left:20px;bottom:18px;z-index:2;
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  color:var(--ink);font-size:14px;letter-spacing:0.2em;
+}
+.hv-tile-num{
+  position:absolute;right:20px;top:18px;z-index:2;
+  font-family:'Cormorant Garamond', serif;
+  color:var(--gold-lt);font-size:36px;font-weight:300;line-height:1;
+}
+.hv-tile-1 .ja-big{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:'Noto Serif JP', serif;
+  color:rgba(232,203,140,0.18);font-size:160px;font-weight:300;line-height:1;
+  z-index:1;
+}
+.hv-tile-2 .accent-text{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:48px;color:rgba(255,255,255,0.85);line-height:1;
+}
+.hv-tile-3 .icon-text{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:'Cormorant Garamond', serif;
+  font-size:80px;color:var(--gold-lt);line-height:1;font-weight:400;
+}
+
+@media(max-width:900px){
+  .hero{min-height:auto;padding:50px 24px}
+  .hero-inner{grid-template-columns:1fr;gap:50px}
+  .hero-visual{aspect-ratio:1/1.05;max-width:500px;margin:0 auto;width:100%}
+}
+
+/* Section base */
+section{padding:140px 32px;position:relative}
+.container{max-width:1320px;margin:0 auto}
+.sec-head{text-align:center;margin-bottom:80px}
+.sec-eyebrow{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  display:inline-block;font-size:18px;
+  color:var(--gold-lt);letter-spacing:0.4em;margin-bottom:20px;
+}
+.sec-title{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:clamp(30px, 4.8vw, 54px);
+  line-height:1.45;color:var(--ink);
+  margin-bottom:20px;letter-spacing:0.04em;
+}
+.sec-title .accent{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  background:linear-gradient(120deg, var(--gold-lt), var(--rose));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.sec-desc{font-family:'Noto Serif JP', serif;font-weight:300;font-size:14.5px;color:var(--ink-2);max-width:580px;margin:0 auto;line-height:2.1}
+@media(max-width:768px){section{padding:90px 22px}.sec-head{margin-bottom:60px}}
+
+/* Concept */
+.concept-bg{background:var(--bg-2)}
+.concept-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;
+}
+.concept-img{
+  aspect-ratio:4/5;
+  background:linear-gradient(135deg, #2A1F1A, #4A332B);
+  position:relative;overflow:hidden;
+}
+.concept-img::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 30%, rgba(212,162,154,0.25), transparent 60%);
+}
+.concept-img::after{
+  content:'BLOOM';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:'Cormorant Garamond', serif;font-weight:300;
+  font-size:120px;color:rgba(232,203,140,0.25);letter-spacing:0.1em;
+}
+.concept-img-tag{
+  position:absolute;left:24px;bottom:24px;
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  color:var(--gold-lt);font-size:13px;letter-spacing:0.3em;
+}
+.concept-text .sec-eyebrow{display:inline-block;text-align:left;margin-bottom:16px}
+.concept-text h3{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:clamp(24px, 3.4vw, 38px);line-height:1.6;color:var(--ink);
+  margin-bottom:24px;letter-spacing:0.04em;
+}
+.concept-text h3 .accent{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  color:var(--gold-lt);font-weight:500;
+}
+.concept-text p{
+  font-family:'Noto Serif JP', serif;font-weight:300;font-size:14.5px;
+  color:var(--ink-2);margin-bottom:18px;line-height:2.1;
+}
+.concept-sign{
+  display:flex;align-items:center;gap:14px;margin-top:36px;
+  padding-top:28px;border-top:1px solid var(--line-soft);
+}
+.concept-sign-en{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:24px;color:var(--gold-lt);
+}
+.concept-sign-jp{font-size:12px;color:var(--muted);letter-spacing:0.15em}
+@media(max-width:900px){.concept-grid{grid-template-columns:1fr;gap:50px}.concept-img{max-width:420px;margin:0 auto;aspect-ratio:1/1.1}}
+
+/* Services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.service{
+  position:relative;padding:50px 36px;
+  background:var(--bg-2);
+  border:1px solid var(--line-soft);
+  overflow:hidden;
+  transition:transform .4s, border-color .4s;
+}
+.service:hover{transform:translateY(-8px);border-color:var(--gold)}
+.service-num{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:60px;color:var(--gold);opacity:0.4;line-height:1;
+  margin-bottom:24px;font-weight:400;
+}
+.service h4{
+  font-family:'Noto Serif JP', serif;font-weight:400;
+  font-size:22px;color:var(--ink);
+  margin-bottom:8px;letter-spacing:0.04em;
+}
+.service-en{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:14px;color:var(--gold-lt);letter-spacing:0.2em;margin-bottom:20px;
+}
+.service p{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:13.5px;color:var(--ink-2);line-height:2;margin-bottom:24px;
+}
+.service-features{display:flex;flex-direction:column;gap:9px}
+.service-feature{
+  display:flex;align-items:center;gap:10px;
+  font-size:12.5px;color:var(--ink-2);
+}
+.service-feature::before{
+  content:'';width:6px;height:6px;background:var(--gold);
+  border-radius:50%;flex-shrink:0;
+}
+@media(max-width:900px){.services{grid-template-columns:1fr;gap:20px}}
+
+/* Menu */
+.menu-bg{background:var(--bg-2)}
+.menu-tabs{
+  display:flex;justify-content:center;gap:0;
+  border-bottom:1px solid var(--line);margin-bottom:50px;flex-wrap:wrap;
+}
+.menu-tab{
+  padding:18px 30px;
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:18px;color:var(--muted);
+  letter-spacing:0.2em;
+  border-bottom:1px solid transparent;
+  margin-bottom:-1px;cursor:pointer;
+  transition:color .25s, border-color .25s;
+}
+.menu-tab.active, .menu-tab:hover{color:var(--gold-lt);border-bottom-color:var(--gold)}
+.menu-list{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:1px;background:var(--line-soft)}
+.menu-row{
+  background:var(--bg);
+  display:grid;grid-template-columns:1fr auto auto;
+  gap:30px;padding:26px 30px;align-items:center;
+  transition:background .25s;
+}
+.menu-row:hover{background:var(--panel)}
+.menu-row-name{
+  font-family:'Noto Serif JP', serif;font-weight:400;
+  font-size:17px;color:var(--ink);letter-spacing:0.03em;
+}
+.menu-row-name .desc{
+  display:block;font-family:'Inter';font-weight:300;
+  font-size:12.5px;color:var(--muted);margin-top:4px;letter-spacing:0;
+}
+.menu-row-time{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:14px;color:var(--ink-2);letter-spacing:0.15em;
+}
+.menu-row-price{
+  font-family:'Cormorant Garamond', serif;
+  font-size:24px;color:var(--gold-lt);font-weight:500;letter-spacing:0.05em;
+  white-space:nowrap;
+}
+.menu-row-price .yen{font-size:13px;margin-right:2px}
+.menu-row-price .from{font-size:11px;color:var(--muted);font-family:'Inter';font-weight:300;letter-spacing:0.1em}
+
+.menu-trial{
+  margin-top:60px;
+  background:linear-gradient(135deg, var(--rose-dk), var(--gold));
+  padding:50px 36px;text-align:center;
+  position:relative;
+}
+.menu-trial-tag{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:16px;color:rgba(14,11,10,0.7);letter-spacing:0.4em;margin-bottom:14px;
+}
+.menu-trial-title{
+  font-family:'Noto Serif JP', serif;font-weight:500;
+  font-size:24px;color:var(--bg);margin-bottom:16px;letter-spacing:0.05em;
+}
+.menu-trial-old{font-size:13px;color:rgba(14,11,10,0.6);text-decoration:line-through;margin-bottom:6px}
+.menu-trial-new{
+  font-family:'Cormorant Garamond', serif;font-weight:500;
+  font-size:64px;color:var(--bg);line-height:1;
+}
+.menu-trial-new .yen{font-size:24px}
+.menu-trial-note{font-size:12px;color:rgba(14,11,10,0.65);margin-top:12px;letter-spacing:0.1em}
+
+@media(max-width:700px){
+  .menu-row{grid-template-columns:1fr;gap:8px;text-align:left;padding:22px 22px}
+  .menu-row-time, .menu-row-price{text-align:left}
+}
+
+/* Stylist */
+.stylists{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.stylist{
+  background:var(--bg-2);border:1px solid var(--line-soft);
+  overflow:hidden;
+  transition:transform .4s, border-color .4s;
+}
+.stylist:hover{transform:translateY(-6px);border-color:var(--gold)}
+.stylist-img{
+  aspect-ratio:1/1.15;position:relative;overflow:hidden;
+  background:linear-gradient(135deg, #2A1F1A, #4A332B);
+}
+.stylist-img::after{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 30%, rgba(232,203,140,0.2), transparent 60%);
+}
+.stylist-img-initial{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:130px;color:var(--gold-lt);font-weight:400;
+  line-height:1;
+}
+.stylist-info{padding:28px 26px}
+.stylist-role{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-size:13px;color:var(--gold-lt);letter-spacing:0.25em;margin-bottom:8px;
+}
+.stylist-name{
+  font-family:'Noto Serif JP', serif;font-weight:400;
+  font-size:20px;color:var(--ink);letter-spacing:0.04em;margin-bottom:6px;
+}
+.stylist-name-en{font-size:11px;color:var(--muted);letter-spacing:0.3em;text-transform:uppercase;margin-bottom:18px}
+.stylist-bio{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:13px;color:var(--ink-2);line-height:1.95;margin-bottom:18px;
+}
+.stylist-tags{display:flex;flex-wrap:wrap;gap:6px}
+.stylist-tag{
+  font-size:10.5px;letter-spacing:0.1em;
+  padding:4px 10px;border:1px solid var(--line);
+  color:var(--ink-2);
+}
+@media(max-width:900px){.stylists{grid-template-columns:1fr;gap:24px}}
+
+/* Gallery */
+.gallery{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+}
+.gal{
+  aspect-ratio:3/4;position:relative;overflow:hidden;
+  background:var(--bg-2);
+  cursor:pointer;
+  transition:transform .5s;
+}
+.gal:hover{transform:scale(1.02)}
+.gal::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 30%, rgba(232,203,140,0.18), transparent 60%);
+  z-index:1;
+}
+.gal::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg, transparent 60%, rgba(14,11,10,0.85));
+  z-index:2;
+}
+.gal-1{background:linear-gradient(135deg, #3A2922, #5C3F33)}
+.gal-2{background:linear-gradient(135deg, #2A1F1A, #4A332B)}
+.gal-3{background:linear-gradient(135deg, var(--rose-dk), var(--rose))}
+.gal-4{background:linear-gradient(135deg, #1A1614, #3A2D24)}
+.gal-5{background:linear-gradient(135deg, #4A332B, #6B4A3E)}
+.gal-6{background:linear-gradient(135deg, #2A2420, #4A332B)}
+.gal-7{background:linear-gradient(135deg, var(--rose), #C9A86A)}
+.gal-8{background:linear-gradient(135deg, #2A1F1A, #4A332B)}
+.gal-label{
+  position:absolute;left:16px;bottom:14px;z-index:3;
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  color:var(--gold-lt);font-size:13px;letter-spacing:0.2em;
+}
+.gal-num{
+  position:absolute;right:14px;top:12px;z-index:3;
+  font-family:'Cormorant Garamond', serif;
+  color:var(--gold-lt);font-size:16px;letter-spacing:0.05em;
+}
+@media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+/* Voice */
+.voice-bg{background:var(--bg-2)}
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.voice-card{
+  background:var(--bg);border:1px solid var(--line-soft);
+  padding:36px 32px;position:relative;
+}
+.voice-card::before{
+  content:'"';position:absolute;top:-20px;left:24px;
+  font-family:'Cormorant Garamond', serif;
+  font-size:100px;color:var(--gold);line-height:1;
+}
+.voice-stars{color:var(--gold-lt);font-size:14px;margin-bottom:16px;letter-spacing:0.2em}
+.voice-text{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:14px;color:var(--ink-2);line-height:2.1;margin-bottom:24px;min-height:130px;
+}
+.voice-meta{
+  display:flex;align-items:center;gap:14px;
+  border-top:1px solid var(--line-soft);padding-top:18px;
+}
+.voice-avatar{
+  width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg, var(--rose), var(--gold));
+  display:flex;align-items:center;justify-content:center;
+  color:var(--bg);font-family:'Cormorant Garamond', serif;font-style:italic;
+  font-weight:600;font-size:18px;
+}
+.voice-name{font-size:13.5px;color:var(--ink);font-weight:500}
+.voice-info{font-size:11px;color:var(--muted);letter-spacing:0.05em;margin-top:2px}
+@media(max-width:900px){.voice-grid{grid-template-columns:1fr;gap:20px}}
+
+/* Access */
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:30px}
+.access-info{display:flex;flex-direction:column;gap:24px}
+.access-row{
+  display:grid;grid-template-columns:140px 1fr;gap:20px;
+  padding-bottom:24px;border-bottom:1px solid var(--line-soft);
+}
+.access-label{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  color:var(--gold-lt);font-size:14px;letter-spacing:0.25em;padding-top:2px;
+}
+.access-value{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:14.5px;color:var(--ink);line-height:1.95;
+}
+.access-value strong{font-weight:500;color:var(--gold-lt)}
+.access-map{
+  aspect-ratio:1/1;background:linear-gradient(135deg, #2A1F1A, #4A332B);
+  position:relative;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--gold);
+}
+.access-map-pin{
+  width:80px;height:80px;border-radius:50%;
+  background:var(--gold);color:var(--bg);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond', serif;font-weight:600;font-size:24px;
+  letter-spacing:0.05em;position:relative;
+}
+.access-map-pin::after{
+  content:'';position:absolute;width:24px;height:24px;
+  background:var(--gold);transform:rotate(45deg);
+  bottom:-10px;left:50%;margin-left:-12px;
+}
+@media(max-width:900px){.access-grid{grid-template-columns:1fr;gap:40px}}
+
+/* Final CTA */
+.final-cta{
+  background:
+    radial-gradient(circle at 20% 30%, rgba(212,162,154,0.18), transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(201,168,106,0.18), transparent 50%),
+    var(--bg);
+  text-align:center;padding:140px 32px;
+  position:relative;
+}
+.final-cta::before{
+  content:'';position:absolute;top:0;left:50%;width:1px;height:60px;
+  background:linear-gradient(180deg, transparent, var(--gold));
+}
+.final-cta-eyebrow{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  color:var(--gold-lt);font-size:22px;letter-spacing:0.4em;margin-bottom:24px;
+}
+.final-cta h2{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:clamp(34px, 5vw, 60px);
+  line-height:1.45;color:var(--ink);margin-bottom:30px;letter-spacing:0.04em;
+}
+.final-cta h2 .accent{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  background:linear-gradient(120deg, var(--gold-lt), var(--rose));
+  -webkit-background-clip:text;background-clip:text;color:transparent;font-weight:500;
+}
+.final-cta-desc{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:15px;color:var(--ink-2);max-width:540px;margin:0 auto 50px;line-height:2.1;
+}
+.final-cta-buttons{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.final-cta-note{font-size:11px;color:var(--muted);letter-spacing:0.2em;text-transform:uppercase}
+
+/* Footer */
+footer{background:var(--bg-2);border-top:1px solid var(--line-soft);padding:70px 32px 30px}
+.foot-inner{max-width:1320px;margin:0 auto}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;margin-bottom:50px}
+.foot-brand p{
+  font-family:'Noto Serif JP', serif;font-weight:300;
+  font-size:13px;color:var(--ink-2);margin-top:20px;line-height:2;
+}
+.foot-col h5{
+  font-family:'Cormorant Garamond', serif;font-style:italic;
+  color:var(--gold-lt);font-size:15px;letter-spacing:0.3em;margin-bottom:20px;
+}
+.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.foot-col li{font-size:12.5px;color:var(--ink-2);letter-spacing:0.05em}
+.foot-bottom{
+  border-top:1px solid var(--line-soft);
+  padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
+  font-size:11px;color:var(--muted);letter-spacing:0.2em;
+}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;gap:30px}}
+@media(max-width:600px){.foot-grid{grid-template-columns:1fr}}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease, transform 1s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<div class="news">
+  <span class="star">★</span> NEW! 春の新規ご来店キャンペーン受付中  <span class="star">★</span>  カット＋カラー＋トリートメント ¥9,800（通常¥18,700）  <span class="star">★</span>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <div class="brand-mark">B</div>
+      <div class="brand-text">
+        <span class="brand-name">BLOOM</span>
+        <span class="brand-sub">HAIR · TOKYO</span>
+      </div>
+    </a>
+    <div class="nav-menu">
+      <a href="#concept">Concept</a>
+      <a href="#service">Service</a>
+      <a href="#menu">Menu</a>
+      <a href="#stylist">Stylist</a>
+      <a href="#access">Access</a>
+      <a href="#contact" class="nav-cta">Reserve</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-text reveal">
+      <div class="hero-tag">— OMOTESANDO HAIR ATELIER —</div>
+      <h1>
+        Style is, <br />
+        the way of <span class="accent">life.</span>
+        <span class="ja">"似合う"が、人生をひらく。</span>
+      </h1>
+      <p>
+        BLOOMは、表参道にひっそりと佇む大人女性のためのデザインヘアサロン。あなたの個性と日常を見つめ、ベストな"似合う"を提案します。
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-main">RESERVE ONLINE →</a>
+        <a href="#" class="btn-line">LINEで予約</a>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <div class="num">12<span style="font-size:18px">+</span></div>
+          <div class="label">YEARS</div>
+        </div>
+        <div class="hero-meta-item">
+          <div class="num">4.9</div>
+          <div class="label">RATING</div>
+        </div>
+        <div class="hero-meta-item">
+          <div class="num">9,800<span style="font-size:14px">↑</span></div>
+          <div class="label">CLIENTS</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hv-tile hv-tile-1">
+        <div class="hv-tile-num">01</div>
+        <div class="ja-big">咲</div>
+        <div class="hv-tile-text">— Bloom yourself</div>
+      </div>
+      <div class="hv-tile hv-tile-2">
+        <div class="hv-tile-num">02</div>
+        <div class="accent-text">— b —</div>
+        <div class="hv-tile-text" style="color:#fff">— Color</div>
+      </div>
+      <div class="hv-tile hv-tile-3">
+        <div class="hv-tile-num">03</div>
+        <div class="icon-text">✦</div>
+        <div class="hv-tile-text">— Cut</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="concept" class="concept-bg">
+  <div class="container">
+    <div class="concept-grid">
+      <div class="concept-img reveal">
+        <div class="concept-img-tag">— Concept</div>
+      </div>
+      <div class="concept-text reveal">
+        <div class="sec-eyebrow">— Our Philosophy —</div>
+        <h3>
+          ヘアスタイルは、<br />
+          <span class="accent">人生を彩る</span>もの。
+        </h3>
+        <p>
+          毎朝鏡を見たときに、自分を好きになれる。そんな"似合う"を提案することが、BLOOMの仕事です。
+        </p>
+        <p>
+          流行のスタイルではなく、あなたの輪郭・髪質・ライフスタイルに寄り添ったデザインを。一人ひとりに向き合うため、ご予約はすべて完全担当制です。
+        </p>
+        <p>
+          静かな空間と、上質なシャンプー、ゆったりとしたミラー前のひととき。BLOOMで過ごす時間そのものが、ご褒美になりますように。
+        </p>
+        <div class="concept-sign">
+          <div class="concept-sign-en">— since 2014</div>
+          <div class="concept-sign-jp">BLOOM hair / Tokyo, Omotesando</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="service">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">— Specialty —</div>
+      <h2 class="sec-title">わたしたちが、<br /><span class="accent">得意とすること。</span></h2>
+    </div>
+    <div class="services">
+      <div class="service reveal">
+        <div class="service-num">01.</div>
+        <h4>透明感カラー</h4>
+        <div class="service-en">— TRANSPARENT COLOR</div>
+        <p>日本人特有の赤みを抑え、透き通るような透明感を引き出すカラー設計。色落ちまで美しいプロセスを提供します。</p>
+        <div class="service-features">
+          <div class="service-feature">外国人風グレージュ</div>
+          <div class="service-feature">ハイトーン・ブリーチワーク</div>
+          <div class="service-feature">白髪ぼかしカラー</div>
+        </div>
+      </div>
+      <div class="service reveal">
+        <div class="service-num">02.</div>
+        <h4>髪質改善 / 縮毛矯正</h4>
+        <div class="service-en">— HAIR REPAIR</div>
+        <p>サラサラなのに、自然な丸み。ダメージを最小限に抑える独自の縮毛矯正技術で、あなたの髪を生まれ変わらせます。</p>
+        <div class="service-features">
+          <div class="service-feature">酸性ストレート</div>
+          <div class="service-feature">髪質改善トリートメント</div>
+          <div class="service-feature">クセ・うねり改善</div>
+        </div>
+      </div>
+      <div class="service reveal">
+        <div class="service-num">03.</div>
+        <h4>大人カット</h4>
+        <div class="service-en">— ADULT CUT</div>
+        <p>骨格・輪郭・髪質を踏まえた、長く似合うデザイン設計。ボブ・ロブ・ミディアムを得意とします。</p>
+        <div class="service-features">
+          <div class="service-feature">骨格補正カット</div>
+          <div class="service-feature">小顔デザインカット</div>
+          <div class="service-feature">ボブ・ロブ専門</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu-bg">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">— Price —</div>
+      <h2 class="sec-title">メニュー<span class="accent">・料金</span></h2>
+      <p class="sec-desc">すべて完全担当制。指名料は頂戴しておりません。</p>
+    </div>
+
+    <div class="menu-tabs">
+      <div class="menu-tab active">CUT</div>
+      <div class="menu-tab">COLOR</div>
+      <div class="menu-tab">PERM</div>
+      <div class="menu-tab">CARE</div>
+    </div>
+
+    <div class="menu-list reveal">
+      <div class="menu-row">
+        <div class="menu-row-name">大人カット<span class="desc">骨格補正・小顔デザイン込み</span></div>
+        <div class="menu-row-time">75 min</div>
+        <div class="menu-row-price"><span class="yen">¥</span>6,800</div>
+      </div>
+      <div class="menu-row">
+        <div class="menu-row-name">透明感カラー<span class="desc">外国人風グレージュ・色味自由</span></div>
+        <div class="menu-row-time">120 min</div>
+        <div class="menu-row-price"><span class="yen">¥</span>9,800<span class="from"> ↑</span></div>
+      </div>
+      <div class="menu-row">
+        <div class="menu-row-name">ハイライト × カラー<span class="desc">立体感のある今っぽいカラー</span></div>
+        <div class="menu-row-time">180 min</div>
+        <div class="menu-row-price"><span class="yen">¥</span>14,800<span class="from"> ↑</span></div>
+      </div>
+      <div class="menu-row">
+        <div class="menu-row-name">酸性縮毛矯正<span class="desc">ダメージ最小限・自然な丸み</span></div>
+        <div class="menu-row-time">240 min</div>
+        <div class="menu-row-price"><span class="yen">¥</span>22,000<span class="from"> ↑</span></div>
+      </div>
+      <div class="menu-row">
+        <div class="menu-row-name">髪質改善トリートメント<span class="desc">3工程の集中ケア</span></div>
+        <div class="menu-row-time">90 min</div>
+        <div class="menu-row-price"><span class="yen">¥</span>8,800</div>
+      </div>
+      <div class="menu-row">
+        <div class="menu-row-name">ヘッドスパ<span class="desc">頭皮ケア・極上のリラックス</span></div>
+        <div class="menu-row-time">60 min</div>
+        <div class="menu-row-price"><span class="yen">¥</span>6,500</div>
+      </div>
+    </div>
+
+    <div class="menu-trial reveal">
+      <div class="menu-trial-tag">— Welcome Plan —</div>
+      <div class="menu-trial-title">新規ご来店 / 春の特別キャンペーン</div>
+      <div class="menu-trial-old">通常 ¥18,700 のところ</div>
+      <div class="menu-trial-new"><span class="yen">¥</span>9,800</div>
+      <div class="menu-trial-note">CUT + COLOR + TREATMENT（指名料込み・税込）</div>
+    </div>
+  </div>
+</section>
+
+<section id="stylist">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">— Stylist —</div>
+      <h2 class="sec-title">スタイリスト<span class="accent">紹介</span></h2>
+      <p class="sec-desc">あなたの"似合う"を一緒に見つける、3名のスペシャリスト。</p>
+    </div>
+    <div class="stylists">
+      <div class="stylist reveal">
+        <div class="stylist-img">
+          <div class="stylist-img-initial">A</div>
+        </div>
+        <div class="stylist-info">
+          <div class="stylist-role">— Founder / Director</div>
+          <div class="stylist-name">Aoi Kawakami</div>
+          <div class="stylist-name-en">— 川上 葵</div>
+          <div class="stylist-bio">12年のキャリアを持ち、ボブ・縮毛矯正のスペシャリスト。雑誌掲載多数。</div>
+          <div class="stylist-tags">
+            <span class="stylist-tag">ボブ</span>
+            <span class="stylist-tag">縮毛矯正</span>
+            <span class="stylist-tag">骨格補正</span>
+          </div>
+        </div>
+      </div>
+      <div class="stylist reveal">
+        <div class="stylist-img">
+          <div class="stylist-img-initial">M</div>
+        </div>
+        <div class="stylist-info">
+          <div class="stylist-role">— Color Director</div>
+          <div class="stylist-name">Misaki Hanabusa</div>
+          <div class="stylist-name-en">— 花房 美咲</div>
+          <div class="stylist-bio">外国人風カラーの第一人者。透明感を引き出す独自配合に定評あり。</div>
+          <div class="stylist-tags">
+            <span class="stylist-tag">グレージュ</span>
+            <span class="stylist-tag">ハイライト</span>
+            <span class="stylist-tag">ブリーチ</span>
+          </div>
+        </div>
+      </div>
+      <div class="stylist reveal">
+        <div class="stylist-img">
+          <div class="stylist-img-initial">R</div>
+        </div>
+        <div class="stylist-info">
+          <div class="stylist-role">— Senior Stylist</div>
+          <div class="stylist-name">Riko Sakamoto</div>
+          <div class="stylist-name-en">— 坂本 莉子</div>
+          <div class="stylist-bio">大人ロング・髪質改善が得意。優しい人柄でリピーター多数。</div>
+          <div class="stylist-tags">
+            <span class="stylist-tag">ロング</span>
+            <span class="stylist-tag">髪質改善</span>
+            <span class="stylist-tag">トリートメント</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">— Gallery —</div>
+      <h2 class="sec-title">スタイル<span class="accent">ギャラリー</span></h2>
+    </div>
+    <div class="gallery">
+      <div class="gal gal-1 reveal"><div class="gal-num">01</div><div class="gal-label">— Bob</div></div>
+      <div class="gal gal-2 reveal"><div class="gal-num">02</div><div class="gal-label">— Greige</div></div>
+      <div class="gal gal-3 reveal"><div class="gal-num">03</div><div class="gal-label">— Highlight</div></div>
+      <div class="gal gal-4 reveal"><div class="gal-num">04</div><div class="gal-label">— Long</div></div>
+      <div class="gal gal-5 reveal"><div class="gal-num">05</div><div class="gal-label">— Lob</div></div>
+      <div class="gal gal-6 reveal"><div class="gal-num">06</div><div class="gal-label">— Bleach</div></div>
+      <div class="gal gal-7 reveal"><div class="gal-num">07</div><div class="gal-label">— Pink</div></div>
+      <div class="gal gal-8 reveal"><div class="gal-num">08</div><div class="gal-label">— Straight</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="voice" class="voice-bg">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">— Voice —</div>
+      <h2 class="sec-title">お客様の<span class="accent">声</span></h2>
+    </div>
+    <div class="voice-grid">
+      <div class="voice-card reveal">
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">骨格補正カットを初めて受けて、本当に小顔に見えるようになりました。家族にも変化を褒められた…！担当はずっと葵さんです。</p>
+        <div class="voice-meta">
+          <div class="voice-avatar">M</div>
+          <div>
+            <div class="voice-name">マキ様</div>
+            <div class="voice-info">30代 / 大人カット・3年通って</div>
+          </div>
+        </div>
+      </div>
+      <div class="voice-card reveal">
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">透明感カラー目当てに表参道へ。色落ちまで本当に綺麗で、毎日が楽しい。BLOOMに出会えて良かったです。</p>
+        <div class="voice-meta">
+          <div class="voice-avatar">N</div>
+          <div>
+            <div class="voice-name">ナナ様</div>
+            <div class="voice-info">20代 / グレージュカラー</div>
+          </div>
+        </div>
+      </div>
+      <div class="voice-card reveal">
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">縮毛矯正をしても、ぺたんとならない。むしろふんわり仕上げてくれる魔法の手。空間も静かでとても落ち着きます。</p>
+        <div class="voice-meta">
+          <div class="voice-avatar">Y</div>
+          <div>
+            <div class="voice-name">ユカ様</div>
+            <div class="voice-info">40代 / 酸性縮毛矯正</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">— Access —</div>
+      <h2 class="sec-title">アクセス<span class="accent">・店舗情報</span></h2>
+    </div>
+    <div class="access-grid">
+      <div class="access-info reveal">
+        <div class="access-row">
+          <div class="access-label">— Salon</div>
+          <div class="access-value"><strong>BLOOM hair</strong><br />〒150-0001<br />東京都渋谷区神宮前4-12-3 表参道BLDG 3F</div>
+        </div>
+        <div class="access-row">
+          <div class="access-label">— Access</div>
+          <div class="access-value">表参道駅 A2出口より徒歩4分<br />明治神宮前駅 4番出口より徒歩6分</div>
+        </div>
+        <div class="access-row">
+          <div class="access-label">— Hours</div>
+          <div class="access-value">11:00 - 21:00（最終受付 20:00）<br />定休日：火曜日</div>
+        </div>
+        <div class="access-row">
+          <div class="access-label">— Tel</div>
+          <div class="access-value">03-XXXX-XXXX</div>
+        </div>
+      </div>
+      <div class="access-map reveal">
+        <div class="access-map-pin">B</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="final-cta">
+  <div class="final-cta-eyebrow">— Reservation —</div>
+  <h2>あなたの"似合う"を、<br /><span class="accent">一緒に見つけに。</span></h2>
+  <p class="final-cta-desc">初めての方には、特別なウェルカムプランをご用意しています。<br />ぜひお気軽にご来店ください。</p>
+  <div class="final-cta-buttons">
+    <a href="#" class="btn-main">RESERVE ONLINE →</a>
+    <a href="#" class="btn-line">LINE で予約・相談</a>
+  </div>
+  <div class="final-cta-note">— RESERVATION OPEN 24H —</div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#" class="brand">
+          <div class="brand-mark">B</div>
+          <div class="brand-text">
+            <span class="brand-name">BLOOM</span>
+            <span class="brand-sub">HAIR · TOKYO</span>
+          </div>
+        </a>
+        <p>表参道の隠れ家ヘアサロン。<br />あなたの"似合う"を、丁寧に。</p>
+      </div>
+      <div class="foot-col">
+        <h5>— Menu</h5>
+        <ul>
+          <li>大人カット</li>
+          <li>透明感カラー</li>
+          <li>酸性縮毛矯正</li>
+          <li>髪質改善</li>
+          <li>ヘッドスパ</li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>— Salon</h5>
+        <ul>
+          <li>Concept</li>
+          <li>Stylist</li>
+          <li>Gallery</li>
+          <li>Voice</li>
+          <li>Access</li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>— Info</h5>
+        <ul>
+          <li>11:00 - 21:00</li>
+          <li>定休日：火曜日</li>
+          <li>表参道駅 徒歩4分</li>
+          <li>03-XXXX-XXXX</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 BLOOM hair. All rights reserved.</div>
+      <div>OMOTESANDO · TOKYO · JAPAN</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+}, {threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+document.querySelectorAll('.menu-tab').forEach(t => {
+  t.addEventListener('click', () => {
+    document.querySelectorAll('.menu-tab').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
